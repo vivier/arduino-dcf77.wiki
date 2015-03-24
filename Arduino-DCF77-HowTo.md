@@ -6,6 +6,8 @@ My DC77 receiver board comes from Conrad:
 
 http://www.conrad.com/ce/en/product/641138/DCF-receiver-board
 
+![DCF77 receiver board](http://blog.vivier.eu/public/recepteur_DCF77.JPG)
+
 * DCF77 pin 1 -> GND arduino
 * DCF77 pin 2 -> 5V  arduino
 * DCF77 pin 3 -> D2  arduino

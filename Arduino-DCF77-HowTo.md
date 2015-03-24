@@ -2,7 +2,7 @@
 
 You need an arduino and a DCF77 receiver board.
 
-My DC77 receiver board comes from Conrad:
+My DCF77 receiver board comes from Conrad:
 
 http://www.conrad.com/ce/en/product/641138/DCF-receiver-board
 

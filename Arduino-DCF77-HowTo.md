@@ -25,7 +25,7 @@ But if you set MODE to 1, the arduino will output data in the [MEINBERG](http://
 The NTP server configuration is as following:
 
 1 Create a softlink between /dev/ttyUSB0 and /dev/refclock.
-  You must create it at every boot except you write the good udev rule to do that.
+  You must create it at every boot except if you write the good udev rule to do that.
 
     ln -s /dev/ttyUSB0 /dev/refclock-0
 

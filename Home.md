@@ -20,3 +20,21 @@ You will have a nice (french) digital watch:
 ![Arduino human readable serial output](http://blog.vivier.eu/public/.ttyUSB0_m.jpg)
 
 But if you set MODE to 1, the arduino will output data in the [MEINBERG](http://www.meinberg.de/english/specs/timestr.htm) format, usable to synchronise an NTP server
+
+The NTP server configuration is as following:
+
+1 Create a softlink between /dev/ttyUSB0 and /dev/refclock.
+  You must create it at every boot except you write the good udev rule to do that.
+
+    ln -s /dev/ttyUSB0 /dev/refclock-0
+
+2 Configure NTP to use the MEINBERG DFC77 protocol
+
+    server 127.127.8.0 mode 2
+    fudge 127.127.8.0 stratum 1
+
+3 restart NTP:
+
+    service ntp restart
+
+![NTP output](http://blog.vivier.eu/public/.ntp_m.jpg)
